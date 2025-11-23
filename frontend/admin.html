@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel de Administración</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <h1>Panel de Administración</h1>
+
+    <div class="nav-buttons">
+      <!-- 🔵 BOTÓN PARA VOLVER AL DASHBOARD -->
+      <a id="btnDashboard" class="btn-nav" href="dashboard.html">Ir al Dashboard</a>
+
+      <!-- 🔴 BOTÓN LOGOUT -->
+      <button id="btnLogout" class="btn-nav logout">Cerrar sesión</button>
+    </div>
+  </header>
+
+  <section class="tabla">
+    <h2>Usuarios Pendientes de Aprobación</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Nombre</th>
+          <th>Email</th>
+          <th>Estado</th>
+          <th>Acción</th>
+        </tr>
+      </thead>
+      <tbody id="tablaPendientes"></tbody>
+    </table>
+  </section>
+
+  <section class="tabla" style="margin-top: 40px;">
+    <h2>Movimientos de Todos los Usuarios</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Usuario</th>
+          <th>Descripción</th>
+          <th>Monto</th>
+          <th>Tipo</th>
+          <th>Fecha</th>
+        </tr>
+      </thead>
+      <tbody id="tablaMovimientos"></tbody>
+    </table>
+  </section>
+
+  <script src="config.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

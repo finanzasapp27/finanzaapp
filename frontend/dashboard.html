@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FinanzaApp</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <div class="header-left">
+      <h1>FinanzaApp</h1>
+      <p>Controla tus ingresos y gastos fácilmente</p>
+    </div>
+
+    <div class="header-right">
+      <!-- BOTÓN PARA ADMIN -->
+      <a href="admin.html" id="linkAdmin" style="padding:6px 10px; background:#2563eb; color:white; border-radius:6px; font-size:14px;">Panel Admin</a>
+
+      <!-- LOGOUT -->
+      <button id="btnLogout" style="margin-left:10px;">Cerrar sesión</button>
+    </div>
+  </header>
+
+  <section class="totales">
+    <div class="card ingreso">
+      <h3>Ingresos</h3>
+      <span id="totalIngresos">$0</span>
+    </div>
+    <div class="card gasto">
+      <h3>Gastos</h3>
+      <span id="totalGastos">$0</span>
+    </div>
+    <div class="card saldo">
+      <h3>Saldo</h3>
+      <span id="saldoTotal">$0</span>
+    </div>
+  </section>
+
+  <section class="formulario">
+    <input type="text" id="descripcion" placeholder="Descripción">
+    <input type="number" id="monto" placeholder="Monto">
+    <select id="monedaMovimiento">
+      <option value="ARS">$ ARS</option>
+      <option value="USD">$ USD</option>
+    </select>
+    <select id="tipo">
+      <option value="ingreso">Ingreso</option>
+      <option value="gasto">Gasto</option>
+    </select>
+    <input type="date" id="fecha">
+    <button id="agregar">Agregar</button>
+  </section>
+
+  <section class="tabla">
+    <table>
+      <thead>
+        <tr>
+          <th>Descripción</th>
+          <th>Monto</th>
+          <th>Tipo</th>
+          <th>Fecha</th>
+          <th>Acción</th>
+        </tr>
+      </thead>
+      <tbody id="lista"></tbody>
+    </table>
+  </section>
+
+  <!-- Contenedor de notificaciones -->
+  <div id="notificaciones"></div>
+
+  <!-- Modal de confirmación -->
+  <div id="modal-confirmacion" class="modal-overlay" style="display: none;">
+    <div class="modal-content">
+      <h3 class="modal-titulo">Confirmar acción</h3>
+      <p class="modal-mensaje" id="modal-mensaje"></p>
+      <div class="modal-botones">
+        <button class="btn-modal btn-cancelar-modal" id="modal-cancelar">Cancelar</button>
+        <button class="btn-modal btn-confirmar-modal" id="modal-confirmar">Aceptar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FinanzaApp - Registro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="auth-container">
+    <div class="auth-card">
+      <h1>Crear cuenta</h1>
+      <p>Registrate y espera la aprobación del admin</p>
+
+      <input type="text" id="regNombre" placeholder="Nombre" />
+      <input type="email" id="regEmail" placeholder="Email" />
+      <input type="password" id="regPassword" placeholder="Contraseña" />
+      <button id="btnRegister">Registrarme</button>
+
+      <p style="margin-top: 16px; font-size: 14px;">
+        ¿Ya tenés cuenta?
+        <a href="index.html">Iniciá sesión</a>
+      </p>
+
+      <p id="regMsg" style="color:#f54b4c; font-size:13px; margin-top:10px;"></p>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="register.js"></script>
+</body>
+</html>

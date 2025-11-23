@@ -1,0 +1,856 @@
+* {
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+/* Auth layout */
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-card {
+  background: #020617;
+  padding: 30px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 380px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+}
+
+.auth-card h1 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.auth-card p {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #9ca3af;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #1e293b;
+  background: #020617;
+  color: #e5e7eb;
+}
+
+button {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+a {
+  color: #60a5fa;
+}
+
+/* Dashboard */
+
+header {
+  padding: 16px 32px;
+  background: #020617;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.header-left h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.header-left p {
+  color: #9ca3af;
+  font-size: 14px;
+  margin: 4px 0 0 0;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.currency-selector {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #0f172a;
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+
+.currency-selector label {
+  color: #9ca3af;
+  font-size: 14px;
+  margin: 0;
+}
+
+.currency-selector select {
+  width: auto;
+  min-width: 100px;
+  padding: 6px 10px;
+  margin: 0;
+  background: #020617;
+  border: 1px solid #1e293b;
+  color: #e5e7eb;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.currency-selector select:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.layout {
+  padding: 20px 32px;
+}
+
+.totales {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.card {
+  flex: 1;
+  min-width: 160px;
+  background: #020617;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.card h3 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+.card span {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.ingreso span { color: #22c55e; }
+.gasto span { color: #ef4444; }
+.saldo span { color: #38bdf8; }
+
+.formulario {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.formulario input,
+.formulario select {
+  flex: 1;
+  min-width: 150px;
+}
+
+.tabla table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #020617;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+  font-size: 14px;
+}
+
+th {
+  background: #111827;
+}
+
+tr:nth-child(even) {
+  background: #020617;
+}
+
+tr:nth-child(odd) {
+  background: #020617e0;
+}
+
+.badge {
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+.badge.ingreso {
+  background: rgba(34,197,94,0.15);
+  color: #4ade80;
+}
+.badge.gasto {
+  background: rgba(239,68,68,0.15);
+  color: #fca5a5;
+}
+
+/* Admin table */
+.admin-table {
+  background: #020617;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.admin-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-table th, .admin-table td {
+  padding: 10px;
+  text-align: left;
+}
+
+.chip {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #111827;
+  color: #9ca3af;
+  font-size: 12px;
+}
+.nav-buttons {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.btn-nav {
+  padding: 10px 16px;
+  background: #1e40af;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.2s;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-nav:hover {
+  background: #1d4ed8;
+}
+
+.logout {
+  background: #dc2626;
+}
+
+.logout:hover {
+  background: #b91c1c;
+}
+
+/* Botones de tabla */
+.btn-editar {
+  background: #059669;
+  padding: 5px 10px;
+  font-size: 12px;
+  margin-right: 5px;
+}
+
+.btn-editar:hover {
+  background: #047857;
+}
+
+.btn-eliminar {
+  background: #dc2626;
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+.btn-eliminar:hover {
+  background: #b91c1c;
+}
+
+/* Botones de guardar y cancelar en modo edición inline */
+.btn-guardar {
+  background: #059669;
+  padding: 5px 10px;
+  font-size: 12px;
+  margin-right: 5px;
+}
+
+.btn-guardar:hover {
+  background: #047857;
+}
+
+.btn-cancelar {
+  background: #64748b;
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+.btn-cancelar:hover {
+  background: #475569;
+}
+
+/* Inputs en modo edición inline */
+.input-edit {
+  width: 100%;
+  padding: 6px 8px;
+  margin-bottom: 0;
+  border-radius: 6px;
+  border: 1px solid #1e293b;
+  background: #0f172a;
+  color: #e5e7eb;
+  font-size: 13px;
+}
+
+.input-edit:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+/* Ajustar el ancho de las celdas en modo edición */
+td .input-edit {
+  min-width: 80px;
+}
+
+td select.input-edit {
+  min-width: 100px;
+}
+
+/* Estilos para el campo de monto en modo edición - Desktop */
+.td-monto-edit {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.simbolo-edit {
+  color: #9ca3af;
+}
+
+.input-monto-edit {
+  flex: 1;
+  min-width: 80px;
+}
+
+.input-moneda-edit {
+  width: 80px;
+}
+
+/* Notificaciones personalizadas */
+#notificaciones {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+}
+
+.notificacion {
+  background: #020617;
+  border-left: 4px solid #2563eb;
+  padding: 16px 20px;
+  border-radius: 8px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+  color: #e5e7eb;
+  font-size: 14px;
+  animation: slideIn 0.3s ease-out;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 300px;
+}
+
+.notificacion.success {
+  border-left-color: #22c55e;
+}
+
+.notificacion.error {
+  border-left-color: #ef4444;
+}
+
+.notificacion.warning {
+  border-left-color: #f59e0b;
+}
+
+.notificacion.info {
+  border-left-color: #38bdf8;
+}
+
+.notificacion-icono {
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.notificacion.success .notificacion-icono {
+  color: #22c55e;
+}
+
+.notificacion.error .notificacion-icono {
+  color: #ef4444;
+}
+
+.notificacion.warning .notificacion-icono {
+  color: #f59e0b;
+}
+
+.notificacion.info .notificacion-icono {
+  color: #38bdf8;
+}
+
+.notificacion-mensaje {
+  flex: 1;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(400px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideOut {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(400px);
+    opacity: 0;
+  }
+}
+
+/* Modal de confirmación */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10000;
+  animation: fadeIn 0.2s ease-out;
+}
+
+.modal-content {
+  background: #020617;
+  border-radius: 12px;
+  padding: 24px;
+  min-width: 400px;
+  max-width: 500px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
+  border: 1px solid #1e293b;
+  animation: scaleIn 0.2s ease-out;
+}
+
+.modal-titulo {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+  color: #e5e7eb;
+}
+
+.modal-mensaje {
+  margin: 0 0 24px 0;
+  color: #9ca3af;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.modal-botones {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+.btn-modal {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-cancelar-modal {
+  background: #374151;
+  color: #e5e7eb;
+}
+
+.btn-cancelar-modal:hover {
+  background: #4b5563;
+}
+
+.btn-confirmar-modal {
+  background: #22c55e;
+  color: white;
+}
+
+.btn-confirmar-modal:hover {
+  background: #16a34a;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* ===================================
+   RESPONSIVE - MOBILE
+   =================================== */
+
+@media (max-width: 768px) {
+  /* Header responsive */
+  header {
+    padding: 12px 16px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .header-left h1 {
+    font-size: 18px;
+  }
+
+  .header-left p {
+    font-size: 12px;
+  }
+
+  .header-right {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .header-right a,
+  .header-right button {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+
+  .currency-selector {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .currency-selector select {
+    flex: 1;
+    max-width: 120px;
+  }
+
+  /* Layout padding */
+  .layout {
+    padding: 16px;
+  }
+
+  /* Tarjetas de totales */
+  .totales {
+    flex-direction: column;
+    gap: 12px;
+    padding: 0 16px;
+    margin-bottom: 16px;
+  }
+
+  .card {
+    width: 100%;
+    min-width: unset;
+  }
+
+  .card h3 {
+    font-size: 12px;
+  }
+
+  .card span {
+    font-size: 18px;
+  }
+
+  /* Formulario responsive */
+  .formulario {
+    flex-direction: column;
+    padding: 0 16px;
+    gap: 8px;
+  }
+
+  .formulario input,
+  .formulario select,
+  .formulario button {
+    width: 100%;
+    min-width: unset;
+    margin-bottom: 0;
+  }
+
+  /* Tabla responsive - modo tarjetas */
+  .tabla {
+    padding: 0 16px;
+    overflow-x: visible;
+  }
+
+  .tabla table,
+  .tabla thead {
+    display: none;
+  }
+
+  /* Vista de tarjetas para móvil */
+  .tabla tbody {
+    display: block;
+  }
+
+  #lista {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  #lista tr {
+    display: flex;
+    flex-direction: column;
+    background: #020617;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    margin-bottom: 12px;
+  }
+
+  #lista td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #1e293b;
+    text-align: left;
+  }
+
+  #lista td:last-child {
+    border-bottom: none;
+    padding-top: 12px;
+  }
+
+  #lista td::before {
+    content: attr(class);
+    font-weight: 600;
+    color: #9ca3af;
+    text-transform: capitalize;
+    margin-right: 8px;
+    flex-shrink: 0;
+  }
+
+  #lista .td-descripcion::before {
+    content: "Descripción: ";
+  }
+
+  #lista .td-monto::before {
+    content: "Monto: ";
+  }
+
+  #lista .td-tipo::before {
+    content: "Tipo: ";
+  }
+
+  #lista .td-fecha::before {
+    content: "Fecha: ";
+  }
+
+  #lista .td-acciones::before {
+    content: "Acciones: ";
+  }
+
+  #lista .td-acciones {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+  }
+
+  /* Botones más grandes en móvil */
+  .btn-editar,
+  .btn-eliminar,
+  .btn-guardar,
+  .btn-cancelar {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+
+  /* Modal responsive */
+  .modal-content {
+    min-width: unset;
+    width: 90%;
+    max-width: 400px;
+    padding: 20px;
+  }
+
+  .modal-titulo {
+    font-size: 18px;
+  }
+
+  .modal-mensaje {
+    font-size: 14px;
+  }
+
+  .modal-botones {
+    flex-direction: column-reverse;
+    gap: 8px;
+  }
+
+  .btn-modal {
+    width: 100%;
+  }
+
+  /* Notificaciones más pequeñas */
+  #notificaciones {
+    top: 10px;
+    right: 10px;
+    left: 10px;
+    max-width: unset;
+  }
+
+  .notificacion {
+    min-width: unset;
+    font-size: 13px;
+    padding: 12px 16px;
+  }
+
+  /* Edición inline en móvil */
+  .input-edit {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  /* Ajustar celdas en modo edición */
+  #lista td.td-monto-edit {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  #lista td.td-monto-edit::before {
+    content: "Monto: ";
+  }
+
+  .simbolo-edit {
+    color: #9ca3af;
+    font-size: 14px;
+  }
+
+  .input-monto-edit {
+    width: 100% !important;
+  }
+
+  .input-moneda-edit {
+    width: 100% !important;
+    max-width: 150px;
+  }
+
+  /* Asegurar que los inputs de edición en móvil sean 100% width */
+  #lista .td-descripcion .input-edit,
+  #lista .td-fecha .input-edit,
+  #lista .td-tipo .input-edit {
+    width: 100%;
+  }
+
+  /* Admin page responsive */
+  .admin-table {
+    padding: 12px;
+    overflow-x: auto;
+  }
+
+  .admin-table table {
+    font-size: 13px;
+  }
+
+  .admin-table th,
+  .admin-table td {
+    padding: 8px;
+    font-size: 12px;
+  }
+
+  /* Auth card en móvil */
+  .auth-card {
+    padding: 24px 20px;
+    margin: 16px;
+  }
+
+  .auth-card h1 {
+    font-size: 20px;
+  }
+
+  .auth-card p {
+    font-size: 13px;
+  }
+}
+
+/* Tablets y pantallas medianas */
+@media (min-width: 769px) and (max-width: 1024px) {
+  header {
+    padding: 14px 24px;
+  }
+
+  .layout {
+    padding: 18px 24px;
+  }
+
+  .totales {
+    padding: 0 24px;
+  }
+
+  .formulario {
+    padding: 0 24px;
+  }
+
+  .tabla {
+    padding: 0 24px;
+  }
+
+  th, td {
+    font-size: 13px;
+    padding: 8px;
+  }
+}

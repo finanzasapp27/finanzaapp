@@ -1,0 +1,51 @@
+services:
+  # Backend API
+  - type: web
+    name: finanzaapp-backend
+    env: node
+    plan: free
+    buildCommand: cd backend && npm install
+    startCommand: cd backend && node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: PGHOST
+        fromDatabase:
+          name: finanzaapp-db
+          property: host
+      - key: PGPORT
+        fromDatabase:
+          name: finanzaapp-db
+          property: port
+      - key: PGDATABASE
+        fromDatabase:
+          name: finanzaapp-db
+          property: database
+      - key: PGUSER
+        fromDatabase:
+          name: finanzaapp-db
+          property: user
+      - key: PGPASSWORD
+        fromDatabase:
+          name: finanzaapp-db
+          property: password
+
+  # Frontend
+  - type: web
+    name: finanzaapp-frontend
+    env: static
+    plan: free
+    buildCommand: echo "No build needed"
+    staticPublishPath: ./frontend
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+
+databases:
+  - name: finanzaapp-db
+    plan: free
+    databaseName: finanzaapp
+    user: finanzaapp

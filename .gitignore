@@ -1,0 +1,32 @@
+# Node modules
+node_modules/
+package-lock.json
+
+# Environment variables
+.env
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Scripts de testing
+backend/insertar_usd.js
+backend/insertar_usd_todos_usuarios.js
+backend/test_moneda.js
+backend/verificar_columna.js
+backend/add_moneda_column.sql
